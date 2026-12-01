@@ -5,6 +5,8 @@
 
 Painel interativo para explorar os preços de combustíveis no Brasil por **estado, município, produto e bandeira**. É a camada de visualização do projeto [pipeline-combustiveis-anp](https://github.com/anneetwo/pipeline-combustiveis-anp).
 
+🔗 **Acesse online:** [https://combustiveis-anne.streamlit.app](https://combustiveis-anne.streamlit.app)
+
 ![Dashboard de preços de combustíveis](docs/dashboard.png)
 
 > Dados reais da ANP de jan/2025 a jun/2026 (1,2 milhão de coletas de preço).
