@@ -5,9 +5,9 @@
 
 Painel interativo para explorar os preços de combustíveis no Brasil por **estado, município, produto e bandeira**. É a camada de visualização do projeto [pipeline-combustiveis-anp](https://github.com/anneetwo/pipeline-combustiveis-anp).
 
-🔗 **Acesse online:** _link do Streamlit Community Cloud_
+![Dashboard de preços de combustíveis](docs/dashboard.png)
 
-<!-- Coloque aqui um print do dashboard: ![Dashboard](docs/dashboard.png) -->
+> Dados reais da ANP de jan/2025 a jun/2026 (1,2 milhão de coletas de preço).
 
 ## O que o painel responde
 
@@ -38,7 +38,7 @@ cp ../pipeline-combustiveis-anp/data/marts/*.csv data/
 rm -f data/AMOSTRA_SINTETICA
 ```
 
-> Enquanto o arquivo `data/AMOSTRA_SINTETICA` existir, o painel avisa que está mostrando dados de demonstração.
+> Os CSVs também ficam publicados em [`data/marts/`](https://github.com/anneetwo/pipeline-combustiveis-anp/tree/main/data/marts) no repositório do pipeline, atualizados todo mês por um GitHub Actions. Se o arquivo `data/AMOSTRA_SINTETICA` existir, o painel avisa que está mostrando dados de demonstração.
 
 ## Como executar
 
